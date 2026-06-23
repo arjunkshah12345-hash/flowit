@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="PomoFlow is a minimal Pomodoro timer for staying focused in flow."
+    >
+    <title>PomoFlow | Focus in flow</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p>Focus in flow</p>
+        <h1>PomoFlow</h1>
+      </header>
+
+      <section aria-labelledby="timer-title">
+        <h2 id="timer-title">Pomodoro Timer</h2>
+        <output id="timer-display" aria-live="polite">25:00</output>
+
+        <div aria-label="Timer controls">
+          <button id="start-button" type="button">Start</button>
+          <button id="pause-button" type="button">Pause</button>
+          <button id="reset-button" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section aria-labelledby="session-title">
+        <h2 id="session-title">Sessions</h2>
+        <p>
+          Completed:
+          <output id="session-count" aria-live="polite">0</output>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
